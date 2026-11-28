@@ -1,0 +1,6 @@
+{
+  "name": "AI Safety Manager",
+  "description": "Comprehensive HSE Safety Manager for UAE and GCC construction sites. Features AI-powered RAMS generation, Permit-to-Work conflict detection, incident analysis, and site risk scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
