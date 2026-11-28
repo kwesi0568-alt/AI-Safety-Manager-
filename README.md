@@ -8,9 +8,9 @@ Built by a Safety Officer for live construction sites.
 
 AI Safety Manager helps safety teams plan, track, and document site safety - inspections, risk assessments, permits, incidents, corrective actions, and reports - in one clean dashboard.
 
-**Live Demo:** [Add your Vercel / Cloud Run link here]
+**Live Demo:** [Coming Soon]
 
-**Built by:** Gabriel Atta — Safety Officer | NEBOSH IGC | OSHA 30-Hour (IASP) | 4+ Years High-Rise Construction
+**Built by:** Gabriel Atta - Safety Officer | NEBOSH IGC | OSHA 30-Hour (IASP) | 4+ Years High-Rise Construction
 
 **Built for:** UAE / GCC Construction - ISO 45001, Abu Dhabi OSHAD CoP, 【entity-Dubai Municipality¦canonical_name=Dubai Municipality】 Code
 
@@ -29,15 +29,16 @@ AI Safety Manager helps safety teams plan, track, and document site safety - ins
 
 - **PTW + SIMOPS Conflict Detection:** Create, approve, suspend, close permits — and auto-detect space-time conflicts between concurrent high-risk activities
 - **RAMS / JSA Generator:** Task-specific Risk Assessments & Method Statements with Gulf civil work templates
+
 - **Incident Forensics & CAPA:** Log near-misses with photos, classify human / equipment / environment / systemic factors, track CAPA to closure
 - **Live Site Risk Scoring:** 0–100 dynamic risk score, KPIs, contractor risk overview
+
 - **HSE Command Center:** Alerts, corrective actions tracker, live site map, AI Safety Assistant
 
 ### Why I built it
 
 On site, safety lives in WhatsApp, paper forms, and Excel sheets.
-Things get lost. Actions stay open. Audits become a scramble.
-Permits overlap. No one sees the full risk picture.
+Things get lost. Actions stay open. Audits become a scramble. Permits overlap. No one sees the full risk picture.
 
 I built AI Safety Manager to give a safety officer one place to answer: What's open? What's overdue? What's the risk today?
 
