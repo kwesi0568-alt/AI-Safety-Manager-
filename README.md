@@ -6,20 +6,23 @@ An occupational Health, Safety & Environment (HSE) intelligence platform built f
 
 Built by a Safety Officer for live construction sites.
 
-AI Safety Manager helps safety teams plan, track, and document
-site safety - inspections, risk assessments, permits, incidents,
-corrective actions, and reports - in one clean dashboard.
+AI Safety Manager helps safety teams plan, track, and document site safety - inspections, risk assessments, permits, incidents, corrective actions, and reports - in one clean dashboard.
 
 **Live Demo:** [Add your Vercel / Cloud Run link here]
+
 **Built by:** Gabriel Atta — Safety Officer | NEBOSH IGC | OSHA 30-Hour (IASP) | 4+ Years High-Rise Construction
+
 **Built for:** UAE / GCC Construction - ISO 45001, Abu Dhabi OSHAD CoP, 【entity-Dubai Municipality¦canonical_name=Dubai Municipality】 Code
-**Part of:** Safety Meets Tech Suite — with SafetyStory AI
+
+**Part of:** Safety Meets Tech Suite - with SafetyStory AI
 
 ### Try it in 60 seconds
 
 1. Open PTW Hub → Create a permit: "Hot Work + Work at Height, Level 12, Zone B"
 2. Open SIMOPS Auditor → See if it flags a conflict with a crane lift in the same zone
+
 3. Open RAMS / JSA Generator → Generate a task-specific RAMS with initial vs. residual risk
+
 4. Open Incident Forensics → Log a near-miss, get root-cause + CAPA actions
 
 ### What it does
